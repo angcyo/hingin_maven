@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata modelVersion="1.1.0">
+  <groupId>com.angcyo</groupId>
+  <artifactId>canvas2_lp</artifactId>
+  <versioning>
+    <lastUpdated>20250813041535</lastUpdated>
+    <snapshot>
+      <timestamp>20250813.041535</timestamp>
+      <buildNumber>80</buildNumber>
+    </snapshot>
+    <snapshotVersions>
+      <snapshotVersion>
+        <extension>aar</extension>
+        <value>hingin-20250813.041535-80</value>
+        <updated>20250813041535</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>pom</extension>
+        <value>hingin-20250813.041535-80</value>
+        <updated>20250813041535</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <classifier>sources</classifier>
+        <extension>jar</extension>
+        <value>hingin-20250813.041535-80</value>
+        <updated>20250813041535</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>module</extension>
+        <value>hingin-20250813.041535-80</value>
+        <updated>20250813041535</updated>
+      </snapshotVersion>
+    </snapshotVersions>
+  </versioning>
+  <version>hingin-SNAPSHOT</version>
+</metadata>
